@@ -7,6 +7,15 @@ class TextStatsTest(unittest.TestCase):
     def test_word_count_simple(self):
         self.assertEqual(word_count("hello world"), 2)
 
+    def test_word_count_multiple_spaces(self):
+        self.assertEqual(word_count("hello   world"), 2)
+
+    def test_word_count_tabs_and_newlines(self):
+        self.assertEqual(word_count("a\tb\nc"), 3)
+
+    def test_average_word_length_empty(self):
+        self.assertEqual(average_word_length(""), 0.0)
+
     def test_average_word_length(self):
         self.assertEqual(average_word_length("ab abcd"), 3.0)
 
