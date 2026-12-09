@@ -1,3 +1,7 @@
 # Contributing
-- AI-assisted pull requests are welcome; please disclose AI assistance in the PR description.
-- Run `python -m unittest` before submitting.
+
+AI-assisted pull requests are welcome.
+
+Please disclose AI assistance in the pull request.
+
+Run `python -m unittest` before submitting.
